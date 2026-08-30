@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>athlete-os · Política de privacidad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Política de privacidad</h1>
+  <p class="sub">athlete-os · última actualización: 30 de agosto de 2026</p>
+
+  <p>
+    athlete-os es una aplicación personal, de un solo usuario, que corre en un
+    servidor doméstico propiedad de ese mismo usuario. No se ofrece como servicio
+    a terceros, no tiene registro de cuentas y no recibe datos de otras personas.
+  </p>
+
+  <h2>Qué datos de Google se usan</h2>
+  <p>
+    Cuando el usuario autoriza la aplicación, esta obtiene un permiso de YouTube
+    para <strong>crear y gestionar listas de reproducción en su propia cuenta</strong>.
+    Con él, la aplicación busca canciones y publica una lista privada por sesión de
+    entrenamiento.
+  </p>
+  <ul>
+    <li>No se accede a correo, contactos, archivos ni historial de navegación.</li>
+    <li>No se leen datos de otros usuarios de YouTube.</li>
+    <li>No se usa ningún dato de Google para publicidad ni para entrenar modelos.</li>
+  </ul>
+
+  <h2>Qué se almacena y dónde</h2>
+  <ul>
+    <li>
+      El <em>token</em> de autorización, en un fichero del servidor doméstico del
+      usuario, con permisos restringidos a su cuenta del sistema. No se envía a
+      ningún tercero.
+    </li>
+    <li>
+      Los títulos y artistas de las canciones de cada lista, en la base de datos
+      local de la aplicación, para poder corregirla y no repetir sugerencias.
+    </li>
+  </ul>
+  <p>
+    No hay servidores de terceros implicados, ni copias en la nube, ni analítica.
+    Este sitio web es estático: no usa cookies ni registra visitas.
+  </p>
+
+  <h2>Con quién se comparte</h2>
+  <p>Con nadie. Los datos no salen del servidor del usuario, salvo las llamadas a la
+  propia API de YouTube necesarias para crear las listas.</p>
+
+  <h2>Conservación y borrado</h2>
+  <p>
+    El usuario puede revocar el acceso en cualquier momento desde
+    <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>;
+    a partir de ahí la aplicación no puede tocar su cuenta. Borrar el fichero del
+    token en el servidor elimina la autorización almacenada, y borrar la base de
+    datos local elimina el historial de listas.
+  </p>
+
+  <h2>Contacto</h2>
+  <p>
+    A través de <a href="https://github.com/srgmendoza">github.com/srgmendoza</a>.
+  </p>
+
+  <footer><a href="index.html">← athlete-os</a></footer>
+</main>
+</body>
+</html>
